@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rate Domino's Pizza 5 Stars</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: #f8f9fa;
+            color: #202124;
+            text-align: center;
+            padding: 15px;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+        .card {
+            background: #ffffff;
+            padding: 20px 15px;
+            border-radius: 16px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            max-width: 440px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+        h1 { font-size: 20px; color: #002561; margin-top: 0; margin-bottom: 5px; }
+        p { color: #5f6368; font-size: 13px; margin-bottom: 15px; line-height: 1.4; }
+        .scroll-container {
+            max-height: 400px;
+            overflow-y: auto;
+            text-align: left;
+            padding-right: 5px;
+            margin-bottom: 15px;
+        }
+        .review-option {
+            background: #f1f3f4;
+            padding: 12px 14px;
+            border-radius: 8px;
+            color: #3c4043;
+            margin-bottom: 12px;
+            border-left: 4px solid #002561;
+            font-size: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .review-text {
+            line-height: 1.4;
+        }
+        .btn {
+            background-color: #002561;
+            color: white;
+            border: none;
+            padding: 8px 12px;
+            font-size: 11px;
+            font-weight: 600;
+            border-radius: 6px;
+            cursor: pointer;
+            align-self: flex-end;
+        }
+        .success {
+            color: #137333;
+            font-size: 13px;
+            margin-top: 10px;
+            display: none;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <h1>Rate Us ⭐⭐⭐⭐⭐</h1>
+        <p>Choose a detailed review below, tap copy & open Google:</p>
+        
+        <div class="scroll-container">
+            <div class="review-option">
+                <span class="review-text">"The cheese burst pizzas at Domino's opposite Indira Nagar are out of this world! Pure molten cheese goodness in every bite."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Unmatched premium taste! The crust is baked to absolute perfection—crispy on the outside and soft on the inside."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The store ambience is bright, clean, and modern. A fantastic environment to hang out with friends and family."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The staff is exceptionally welcoming, polite, and quick with order processing. Excellent hospitality standards!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Garlic bread stuffed with cheese is warm, buttery, and packed with rich flavors. A must-try accompaniment!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The premium toppings and rich blend of herbs give every pizza that signature elite taste we all love."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Super convenient location opposite Indira Nagar with great parking space and seamless dine-in management."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The Choco Lava Cake here is baked to absolute gooey perfection. Rich chocolate melting out with every spoonful!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Impeccable hygiene! The seating tables, kitchen counter, and floor are maintained spotlessly clean."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Fast service even during heavy weekend crowds. Your hot pizza arrives right on time, fresh from the oven."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The Peppy Paneer and Farmhouse pizzas are loaded generously with fresh vegetables and flavorful cheese."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Cozy seating arrangements and pleasant background lighting make dining in a wonderful experience."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The counter staff handles customization requests with a warm smile. Very professional customer service!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Consistent flavor profile and top-tier quality every single time we visit this outlet. Truly reliable taste."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The packaging for takeaways is neat and secure, ensuring the pizzas stay hot and intact until you reach home."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"If you are craving premium fast food with authentic Italian flavors in Khammam, this is the definitive spot."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The non-veg supreme and chicken sausage pizzas are packed with delicious ingredients and aromatic spices."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"Well-trained floor crew who check in on customers to ensure everything is up to standard."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"The air-conditioned dining area provides a cool and relaxing sanctuary from the warm weather outside."</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+
+            <div class="review-option">
+                <span class="review-text">"A fantastic overall dining and takeaway destination. Five stars well deserved for this Domino's branch!"</span>
+                <button class="btn" onclick="copyAndOpen(this)">Copy & Open</button>
+            </div>
+        </div>
+
+        <div class="success" id="successMsg">✓ Copied! Redirecting to Google...</div>
+    </div>
+
+    <script>
+        function copyAndOpen(button) {
+            const text = button.previousElementSibling.innerText;
+            navigator.clipboard.writeText(text).then(() => {
+                document.getElementById("successMsg").style.display = "block";
+                setTimeout(() => {
+                    // PASTE YOUR LONG GOOGLE MAPS LINK HERE INSIDE THE QUOTES
+                    window.location.href = "https://maps.app.goo.gl/fvUY2xibPBnKZJLs5";
+                }, 600);
+            });
+        }
+    </script>
+</body>
+</html>
